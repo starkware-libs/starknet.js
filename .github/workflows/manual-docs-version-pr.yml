@@ -8,6 +8,9 @@ on:
 
 jobs:
   build_docs:
+    permissions:
+      contents: write
+      pull-requests: write
     name: Documentation build
     runs-on: ubuntu-latest
     steps:
